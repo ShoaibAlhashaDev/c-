@@ -1,0 +1,11 @@
+D:\برامج سي شارب\lec2-first_model\lec2-first_model\bin\Debug\lec2-first_model.exe.config
+D:\برامج سي شارب\lec2-first_model\lec2-first_model\bin\Debug\lec2-first_model.exe
+D:\برامج سي شارب\lec2-first_model\lec2-first_model\bin\Debug\lec2-first_model.pdb
+D:\برامج سي شارب\lec2-first_model\lec2-first_model\obj\Debug\lec2-first_model.csproj.AssemblyReference.cache
+D:\برامج سي شارب\lec2-first_model\lec2-first_model\obj\Debug\lec2-first_model.csproj.SuggestedBindingRedirects.cache
+D:\برامج سي شارب\lec2-first_model\lec2-first_model\obj\Debug\lec2_first_model.Form1.resources
+D:\برامج سي شارب\lec2-first_model\lec2-first_model\obj\Debug\lec2_first_model.Properties.Resources.resources
+D:\برامج سي شارب\lec2-first_model\lec2-first_model\obj\Debug\lec2-first_model.csproj.GenerateResource.cache
+D:\برامج سي شارب\lec2-first_model\lec2-first_model\obj\Debug\lec2-first_model.csproj.CoreCompileInputs.cache
+D:\برامج سي شارب\lec2-first_model\lec2-first_model\obj\Debug\lec2-first_model.exe
+D:\برامج سي شارب\lec2-first_model\lec2-first_model\obj\Debug\lec2-first_model.pdb

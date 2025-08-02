@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "lec2-first_model_calcouatorSimple", "lec2-first_model\lec2-first_model_calcouatorSimple.csproj", "{2A1DCF44-1997-40B1-ABEB-5793D2CAD8B9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2A1DCF44-1997-40B1-ABEB-5793D2CAD8B9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2A1DCF44-1997-40B1-ABEB-5793D2CAD8B9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2A1DCF44-1997-40B1-ABEB-5793D2CAD8B9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2A1DCF44-1997-40B1-ABEB-5793D2CAD8B9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {39543345-8E7A-48E1-A2CA-B8ED4D6F0409}
+	EndGlobalSection
+EndGlobal
